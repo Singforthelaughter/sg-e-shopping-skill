@@ -1,0 +1,49 @@
+{
+  "product": "Example Brand Model X 256GB Black",
+  "currency": "SGD",
+  "checked_at": "2026-12-20T14:30:00+08:00",
+  "category": "electronics (phones, laptops, audio)",
+  "review_sources_checked": [
+    {"source": "HardwareZone", "status": "checked", "reason": ""},
+    {"source": "Reddit", "status": "not_listed", "reason": "no relevant threads found"}
+  ],
+  "reviews": [
+    {
+      "theme": "Battery drains fast after 6 months",
+      "sentiment": "bad",
+      "detail": "Reported by 3 of 12 forum posters; brand replaced units in 2 cases.",
+      "count": 3,
+      "of_total": 12,
+      "source": "https://example.com/thread/123",
+      "quote": "battery went from 100 to 80 within six months"
+    }
+  ],
+  "platforms": [
+    {
+      "platform": "Harvey Norman",
+      "status": "checked",
+      "total_num": 1198.0,
+      "price":         {"value": "S$1,199.00", "source": "https://example.com/p/1", "method": "script", "quote": "offers.price=1199.00 offers.priceCurrency=SGD"},
+      "deal":          {"value": "S$20 off with code NEWYEAR", "source": "https://example.com/p/1", "method": "screenshot", "evidence": "shots/hn-deal.png"},
+      "total_cost":    {"value": "S$1,179.00 incl. free delivery", "source": "price+deal+delivery", "method": "computed", "from": ["price", "deal", "delivery"]},
+      "seller_rating": {"value": "4.6/5 from 210 ratings", "source": "https://example.com/p/1", "method": "script", "quote": "aggregateRating 4.6 / 210"},
+      "seller_good":   {"unsure": true, "note": "only 4 seller reviews found"},
+      "seller_bad":    {"missing": true},
+      "warranty":      {"value": "1 year SG warranty", "source": "https://example.com/p/1", "method": "text", "quote": "1 year local manufacturer warranty"},
+      "import_type":   {"value": "Local set", "source": "https://example.com/p/1", "method": "text", "quote": "Singapore set"},
+      "after_sales":   {"missing": true},
+      "delivery":      {"value": "Free delivery, 3 to 5 days", "source": "https://example.com/p/1", "method": "text", "quote": "free delivery 3-5 working days"},
+      "stock":         {"value": "In stock", "source": "https://example.com/p/1", "method": "script", "quote": "availability=InStock"}
+    },
+    {"platform": "Shopee", "status": "blocked", "reason": "HTTP 403 and screenshot showed a captcha"},
+    {"platform": "Carousell", "status": "not_listed", "reason": "no new listing for this exact model"}
+  ],
+  "skipped": [
+    {"platform": "FairPrice", "reason": "category map: not sold"},
+    {"platform": "Taobao", "reason": "category map: no local warranty"},
+    {"platform": "Lazada", "reason": "category map: not in search list this run"},
+    {"platform": "Gain City", "reason": "category map: not in search list this run"},
+    {"platform": "Courts", "reason": "category map: not in search list this run"},
+    {"platform": "Official store", "reason": "category map: not in search list this run"}
+  ]
+}

@@ -1,0 +1,598 @@
+{
+ "product": "Ninja Combi 14-in-1 Multi-Cooker SFP701SM",
+ "currency": "SGD",
+ "checked_at": "2026-12-20T13:07:50+08:00",
+ "category": "small kitchen appliances (new category)",
+ "review_sources_checked": [
+  {
+   "source": "SharkNinja SG product page reviews",
+   "status": "checked",
+   "reason": ""
+  },
+  {
+   "source": "Amazon US rating",
+   "status": "checked",
+   "reason": ""
+  },
+  {
+   "source": "RTINGS",
+   "status": "checked",
+   "reason": ""
+  },
+  {
+   "source": "KitchenRadars",
+   "status": "checked",
+   "reason": ""
+  },
+  {
+   "source": "Reddit",
+   "status": "checked",
+   "reason": "3 threads read, 1 seen as a search snippet only; 1 thread blocked from fetch"
+  },
+  {
+   "source": "Consumer Reports",
+   "status": "blocked",
+   "reason": "scores are behind a paid membership"
+  },
+  {
+   "source": "Shopee reviews",
+   "status": "blocked",
+   "reason": "login wall"
+  },
+  {
+   "source": "Courts and Lazada reviews",
+   "status": "not_listed",
+   "reason": "both listings show no reviews"
+  },
+  {
+   "source": "HardwareZone",
+   "status": "not_checked",
+   "reason": "search returned no SFP701 thread and no forum page was read"
+  },
+  {
+   "source": "YouTube",
+   "status": "not_checked",
+   "reason": "videos were not watched"
+  }
+ ],
+ "reviews": [
+  {
+   "theme": "Fried food is mediocre; only about half of each batch cooks well",
+   "sentiment": "bad",
+   "detail": "RTINGS lab test of the SFP701 air-frying results. Rest comes out under- or over-cooked.",
+   "source": "https://www.rtings.com/air-fryer/reviews/ninja/combi-sfp701-ceramic",
+   "quote": "just half of each batch turning out crispy and well-browned"
+  },
+  {
+   "theme": "Preheats slowly",
+   "sentiment": "bad",
+   "detail": "RTINGS lists slow preheat as a con.",
+   "source": "https://www.rtings.com/air-fryer/reviews/ninja/combi-sfp701-ceramic",
+   "quote": "Preheats slowly."
+  },
+  {
+   "theme": "Turns itself on after use (air-fry mode starts alone)",
+   "sentiment": "bad",
+   "detail": "OP and at least 3 commenters in one Reddit thread report it. One returned it on day 1; another says it still happens occasionally and support did not reply.",
+   "count": 4,
+   "source": "https://www.reddit.com/r/airfryer/comments/1cs33kp/anyone_had_similar_issues_with_the_ninja/",
+   "quote": "I had the same issue on the first day using it, had to return it"
+  },
+  {
+   "theme": "Screen glitch right after purchase",
+   "sentiment": "bad",
+   "detail": "Single report: mode display glitched, fixed by unplugging. One user, no count.",
+   "source": "https://www.reddit.com/r/airfryer/comments/1eh1fa1/bought_a_ninja_combi_all_in_one_cooker_but_it/",
+   "quote": "Then the screen glitched out. I unplugged it, and the system fixed itself."
+  },
+  {
+   "theme": "Louder clicking noise after about a month",
+   "sentiment": "bad",
+   "detail": "Single report, during air fry and steam. Outcome unknown. Read from a search snippet, not the full thread.",
+   "source": "https://www.reddit.com/r/CombiSteamOvenCooking/comments/1wnspo0/ninja_combi_clicking/",
+   "quote": "We recently noticed a louder clicking noise coming from it today."
+  },
+  {
+   "theme": "Coated metal on the side of the tray peeled and cut a finger",
+   "sentiment": "bad",
+   "detail": "Single report in the same thread. Coating peeling off the tray edge.",
+   "source": "https://www.reddit.com/r/airfryer/comments/1cs33kp/anyone_had_similar_issues_with_the_ninja/",
+   "quote": "The metal on the side is coated, so that is peeling off"
+  },
+  {
+   "theme": "Very versatile; good for large batches (about 4 people)",
+   "sentiment": "good",
+   "detail": "RTINGS: wide mode range, 6.3 qt capacity.",
+   "source": "https://www.rtings.com/air-fryer/reviews/ninja/combi-sfp701-ceramic",
+   "quote": "Excellent versatility makes it a good choice for alternate cooking methods."
+  },
+  {
+   "theme": "Looks good and the glass door lets you watch cooking",
+   "sentiment": "good",
+   "detail": "KitchenRadars hands-on review.",
+   "source": "https://kitchenradars.com/ninja-combi-all-in-one-multicooker/",
+   "quote": "looks brilliant in the kitchen"
+  },
+  {
+   "theme": "Rated 4.5/5 on Amazon US (1,423 ratings)",
+   "sentiment": "good",
+   "detail": "US listing, not Singapore. Star rating only, no review text read.",
+   "source": "https://www.amazon.com/Ninja-SFP701-Multicooker-Functions-Accessories/dp/B0C8WN349L",
+   "quote": "4.5 out of 5 stars"
+  },
+  {
+   "theme": "Rated 4.5 with 223 reviews on the SharkNinja SG page",
+   "sentiment": "good",
+   "detail": "Brand's own store, so ratings may skew positive. Review text not read.",
+   "count": 223,
+   "of_total": 223,
+   "source": "https://sharkninja.sg/products/ninja-combi-14-in-1-multicooker-sfp701",
+   "quote": "Read 223 Reviews"
+  }
+ ],
+ "platforms": [
+  {
+   "platform": "Official store",
+   "status": "checked",
+   "total_num": 599.0,
+   "price": {
+    "value": "S$599.00 (was S$699.00)",
+    "source": "https://sharkninja.sg/products/ninja-combi-14-in-1-multicooker-sfp701",
+    "method": "text",
+    "quote": "$699.00 $599.00 -$100.00 or 4 X $149.75",
+    "short": "S$599"
+   },
+   "deal": {
+    "value": "S$100 off; or 4 x S$149.75 instalments",
+    "source": "https://sharkninja.sg/products/ninja-combi-14-in-1-multicooker-sfp701",
+    "method": "text",
+    "quote": "-$100.00 or 4 X $149.75",
+    "short": "S$100 off / 4x149.75"
+   },
+   "total_cost": {
+    "value": "S$599.00 with free shipping (order above S$99)",
+    "source": "computed",
+    "method": "computed",
+    "from": [
+     "price",
+     "delivery"
+    ]
+   },
+   "seller_rating": {
+    "value": "4.5 stars, 223 product reviews (product page)",
+    "source": "https://sharkninja.sg/products/ninja-combi-14-in-1-multicooker-sfp701",
+    "method": "text",
+    "quote": "Read 223 Reviews"
+   },
+   "seller_good": {
+    "missing": true
+   },
+   "seller_bad": {
+    "missing": true
+   },
+   "warranty": {
+    "unsure": true,
+    "note": "SharkNinja SG page does not state the length; the FairPrice listing sold by SharkNinja Official Store says 1 year",
+    "value": "1 year local manufacturer warranty",
+    "source": "https://www.fairprice.com.sg/product/ninja-combi-14-in-1-multicooker-sfp701",
+    "method": "text",
+    "quote": "1 Year Local Manufacturer Warranty",
+    "short": "1 yr (via FairPrice)"
+   },
+   "import_type": {
+    "value": "Local: sold by SharkNinja Singapore Pte. Ltd.",
+    "source": "https://sharkninja.sg/products/ninja-combi-14-in-1-multicooker-sfp701",
+    "method": "text",
+    "quote": "SharkNinja Singapore Pte."
+   },
+   "after_sales": {
+    "missing": true
+   },
+   "delivery": {
+    "value": "Free shipping above S$99. Deliveries paused for stocktake, resume 22 Dec",
+    "source": "https://sharkninja.sg/products/ninja-combi-14-in-1-multicooker-sfp701",
+    "method": "text",
+    "quote": "Deliveries will resume from 22 December.",
+    "short": "ships from 22 Dec"
+   },
+   "stock": {
+    "unsure": true,
+    "note": "Add to cart is shown, but no stock level and deliveries pause until 22 Dec",
+    "short": "In stock?"
+   }
+  },
+  {
+   "platform": "FairPrice",
+   "status": "checked",
+   "total_num": 599.0,
+   "price": {
+    "value": "S$599.00 (was S$699.00)",
+    "source": "https://www.fairprice.com.sg/product/ninja-combi-14-in-1-multicooker-sfp701",
+    "method": "text",
+    "quote": "$599.00",
+    "short": "S$599"
+   },
+   "deal": {
+    "value": "Save S$100 (until 31 Dec 2026)",
+    "source": "https://www.fairprice.com.sg/product/ninja-combi-14-in-1-multicooker-sfp701",
+    "method": "text",
+    "quote": "Save $100.00",
+    "short": "S$100 off to 31 Dec"
+   },
+   "total_cost": {
+    "unsure": true,
+    "note": "Delivery fee not read; item is out of stock online anyway"
+   },
+   "seller_rating": {
+    "missing": true
+   },
+   "seller_good": {
+    "missing": true
+   },
+   "seller_bad": {
+    "missing": true
+   },
+   "warranty": {
+    "value": "1 year local manufacturer warranty",
+    "source": "https://www.fairprice.com.sg/product/ninja-combi-14-in-1-multicooker-sfp701",
+    "method": "text",
+    "quote": "1 Year Local Manufacturer Warranty",
+    "short": "1 yr local"
+   },
+   "import_type": {
+    "value": "Local: sold by SharkNinja Official Store on FairPrice",
+    "source": "https://www.fairprice.com.sg/product/ninja-combi-14-in-1-multicooker-sfp701",
+    "method": "text",
+    "quote": "SharkNinja Official Store"
+   },
+   "after_sales": {
+    "missing": true
+   },
+   "delivery": {
+    "missing": true
+   },
+   "stock": {
+    "value": "Out of stock online",
+    "source": "https://www.fairprice.com.sg/product/ninja-combi-14-in-1-multicooker-sfp701",
+    "method": "text",
+    "quote": "Out of stock online",
+    "short": "Out of stock"
+   }
+  },
+  {
+   "platform": "Courts",
+   "status": "checked",
+   "total_num": 599.0,
+   "price": {
+    "value": "S$599.00",
+    "source": "https://www.courts.com.sg/ninja-combi-14-in-1-multi-cooker,-oven-and-air-fryer-sfp701sm-IP223667.html",
+    "method": "script",
+    "quote": "{\"url\": {}, \"@type\": \"Offer\", \"priceCurrency\": \"SGD\", \"price\": \"599.00\", \"availability\": \"http://schema.org/InStock\"}",
+    "short": "S$599"
+   },
+   "deal": {
+    "value": "Tagged 'Online Exclusive Deal'; no discount amount shown",
+    "source": "https://www.courts.com.sg/ninja-combi-14-in-1-multi-cooker,-oven-and-air-fryer-sfp701sm-IP223667.html",
+    "method": "text",
+    "quote": "Online Exclusive Deal",
+    "short": "'Online Exclusive'"
+   },
+   "total_cost": {
+    "unsure": true,
+    "note": "Delivery fee is calculated at checkout"
+   },
+   "seller_rating": {
+    "value": "No customer reviews yet (0)",
+    "source": "https://www.courts.com.sg/ninja-combi-14-in-1-multi-cooker,-oven-and-air-fryer-sfp701sm-IP223667.html",
+    "method": "text",
+    "quote": "5 out of 5 Customer Rating (0)"
+   },
+   "seller_good": {
+    "missing": true
+   },
+   "seller_bad": {
+    "missing": true
+   },
+   "warranty": {
+    "unsure": true,
+    "note": "Base warranty not stated; only paid Courts extensions shown (S$108 / S$138)",
+    "value": "Paid extension from S$108",
+    "source": "https://www.courts.com.sg/ninja-combi-14-in-1-multi-cooker,-oven-and-air-fryer-sfp701sm-IP223667.html",
+    "method": "text",
+    "quote": "COURTS WARRANTY S$ 108.00",
+    "short": "not stated"
+   },
+   "import_type": {
+    "missing": true
+   },
+   "after_sales": {
+    "missing": true
+   },
+   "delivery": {
+    "value": "Typically 3-5 working days; festive notice says delays up to 8-10 working days",
+    "source": "https://www.courts.com.sg/ninja-combi-14-in-1-multi-cooker,-oven-and-air-fryer-sfp701sm-IP223667.html",
+    "method": "text",
+    "quote": "please expect delivery delays of up to 8–10 working days",
+    "short": "3-5d, up to 8-10d"
+   },
+   "stock": {
+    "unsure": true,
+    "note": "Structured data says InStock, but page text says the item is on an indent basis",
+    "value": "Indent basis (lead time varies)",
+    "source": "https://www.courts.com.sg/ninja-combi-14-in-1-multi-cooker,-oven-and-air-fryer-sfp701sm-IP223667.html",
+    "method": "text",
+    "quote": "Item is currently on an indent basis - Depending on product lead time, delivery day may varies",
+    "short": "Indent"
+   }
+  },
+  {
+   "platform": "Gain City",
+   "status": "checked",
+   "total_num": 599.0,
+   "price": {
+    "value": "S$599 (U.P. S$699)",
+    "source": "https://www.gaincity.com/ninja-combi-14in1-multi-cooker-sfp701sm-tb0022262",
+    "method": "script",
+    "quote": "meta price:amount=599 currency=SGD",
+    "short": "S$599"
+   },
+   "deal": {
+    "unsure": true,
+    "note": "Page shows 'TPM Opening Sale - 12% off, add to cart for more discount' (promo to 3 Jan 2027). Not confirmed that it applies to this item",
+    "value": "Possible 12% off at cart",
+    "source": "https://www.gaincity.com/ninja-combi-14in1-multi-cooker-sfp701sm-tb0022262",
+    "method": "text",
+    "quote": "TPM OPENING SALE - 12% OFF ADD TO CART FOR MORE DISCOUNT",
+    "short": "12% off at cart?"
+   },
+   "total_cost": {
+    "unsure": true,
+    "note": "Cart discount not verified; delivery fee not stated"
+   },
+   "seller_rating": {
+    "missing": true
+   },
+   "seller_good": {
+    "missing": true
+   },
+   "seller_bad": {
+    "missing": true
+   },
+   "warranty": {
+    "value": "1 year",
+    "source": "https://www.gaincity.com/ninja-combi-14in1-multi-cooker-sfp701sm-tb0022262",
+    "method": "text",
+    "quote": "Warranty: 1 Year(s)",
+    "short": "1 yr"
+   },
+   "import_type": {
+    "unsure": true,
+    "note": "Page shows a Singapore safety certificate (260110-15) but does not say local set",
+    "value": "Safety certificate no. 260110-15",
+    "source": "https://www.gaincity.com/ninja-combi-14in1-multi-cooker-sfp701sm-tb0022262",
+    "method": "text",
+    "quote": "Safety Certificate No: 260110-15"
+   },
+   "after_sales": {
+    "value": "1-Year Repair Warranty; extra protection 1 yr S$77, 2 yr S$85, 4 yr S$159",
+    "source": "https://www.gaincity.com/ninja-combi-14in1-multi-cooker-sfp701sm-tb0022262",
+    "method": "text",
+    "quote": "Additional 1 year(s) Protection for SGD77.00"
+   },
+   "delivery": {
+    "value": "Same day delivery: order before 4pm, delivered before 10pm (not with Climate Voucher)",
+    "source": "https://www.gaincity.com/ninja-combi-14in1-multi-cooker-sfp701sm-tb0022262",
+    "method": "text",
+    "quote": "Order(s) placed between 12am to 4pm will be delivered within the same day before 10pm.",
+    "short": "same-day if before 4pm"
+   },
+   "stock": {
+    "value": "In stock",
+    "source": "https://www.gaincity.com/ninja-combi-14in1-multi-cooker-sfp701sm-tb0022262",
+    "method": "text",
+    "quote": "IN STOCK",
+    "short": "In stock"
+   }
+  },
+  {
+   "platform": "Best Denki",
+   "status": "checked",
+   "total_num": 559.0,
+   "price": {
+    "value": "S$559 (regular S$699)",
+    "source": "https://www.bestdenki.com.sg/1311902-ninja-combi-oven-sfp701.html",
+    "method": "script",
+    "quote": "meta price:amount=559 currency=SGD",
+    "short": "S$559"
+   },
+   "deal": {
+    "value": "S$140 off regular price S$699",
+    "source": "https://www.bestdenki.com.sg/1311902-ninja-combi-oven-sfp701.html",
+    "method": "text",
+    "quote": "$559.00 $699.00",
+    "short": "S$140 off"
+   },
+   "total_cost": {
+    "unsure": true,
+    "note": "Delivery fee not read"
+   },
+   "seller_rating": {
+    "missing": true
+   },
+   "seller_good": {
+    "missing": true
+   },
+   "seller_bad": {
+    "missing": true
+   },
+   "warranty": {
+    "missing": true
+   },
+   "import_type": {
+    "missing": true
+   },
+   "after_sales": {
+    "missing": true
+   },
+   "delivery": {
+    "missing": true
+   },
+   "stock": {
+    "value": "In stock",
+    "source": "https://www.bestdenki.com.sg/1311902-ninja-combi-oven-sfp701.html",
+    "method": "text",
+    "quote": "Availability:In stock",
+    "short": "In stock"
+   }
+  },
+  {
+   "platform": "Lazada",
+   "status": "checked",
+   "total_num": 599.95,
+   "price": {
+    "value": "S$597.96 (struck-through S$755, -21%)",
+    "source": "https://www.lazada.sg/products/ninja-combi-oven-sfp701-i13883118940.html",
+    "method": "text",
+    "quote": "$597.96 $755.00-21%",
+    "short": "S$597.96 +1.99 ship"
+   },
+   "deal": {
+    "unsure": true,
+    "note": "A 'Vouchers' section exists but no amount was read. The S$755 'original' is above every retailer's S$699 list price, so the 21% is not a real saving",
+    "value": "-21% vs S$755 listed price",
+    "source": "https://www.lazada.sg/products/ninja-combi-oven-sfp701-i13883118940.html",
+    "method": "text",
+    "quote": "$597.96 $755.00-21%",
+    "short": "-21% (fake base)"
+   },
+   "total_cost": {
+    "value": "S$599.95 (S$597.96 + S$1.99 shipping)",
+    "source": "computed",
+    "method": "computed",
+    "from": [
+     "price",
+     "delivery"
+    ]
+   },
+   "seller_rating": {
+    "value": "Seller Best Denki Online: 97% seller rating, 8.3K sold",
+    "source": "https://www.lazada.sg/products/ninja-combi-oven-sfp701-i13883118940.html",
+    "method": "text",
+    "quote": "Seller Ratings 97%"
+   },
+   "seller_good": {
+    "value": "Fast shipping: 90% shipped in 48 hrs",
+    "source": "https://www.lazada.sg/products/ninja-combi-oven-sfp701-i13883118940.html",
+    "method": "text",
+    "quote": "Fast Shipping: 90% Shipped in 48 hrs"
+   },
+   "seller_bad": {
+    "unsure": true,
+    "note": "Listing has no product reviews, and no seller complaints were read",
+    "value": "Listing shows no reviews",
+    "source": "https://www.lazada.sg/products/ninja-combi-oven-sfp701-i13883118940.html",
+    "method": "text",
+    "quote": "This product has no reviews."
+   },
+   "warranty": {
+    "value": "1 year local (Singapore) manufacturer warranty; 15-day change-of-mind return",
+    "source": "https://www.lazada.sg/products/ninja-combi-oven-sfp701-i13883118940.html",
+    "method": "text",
+    "quote": "Change of Mind · 15 Days Free Return · Local (Singapore) Manufacturer Warranty 1 Year",
+    "short": "1 yr local"
+   },
+   "import_type": {
+    "value": "Local (per warranty line); seller is Best Denki Online",
+    "source": "https://www.lazada.sg/products/ninja-combi-oven-sfp701-i13883118940.html",
+    "method": "text",
+    "quote": "Local (Singapore) Manufacturer Warranty 1 Year"
+   },
+   "after_sales": {
+    "value": "0% instalment up to 12 months, from S$49.83/month",
+    "source": "https://www.lazada.sg/products/ninja-combi-oven-sfp701-i13883118940.html",
+    "method": "text",
+    "quote": "0% Interest Instalment Plan: up to 12 months, as low as $49.83 per month."
+   },
+   "delivery": {
+    "value": "Pre-order, ships in 7 days; get by 30 Dec to 2 Jan; shipping S$1.99",
+    "source": "https://www.lazada.sg/products/ninja-combi-oven-sfp701-i13883118940.html",
+    "method": "text",
+    "quote": "Pre-Order (Ship in 7 days)",
+    "short": "30 Dec-2 Jan"
+   },
+   "stock": {
+    "value": "Pre-order",
+    "source": "https://www.lazada.sg/products/ninja-combi-oven-sfp701-i13883118940.html",
+    "method": "text",
+    "quote": "Pre-Order (Ship in 7 days)",
+    "short": "Pre-order"
+   }
+  },
+  {
+   "platform": "Harvey Norman",
+   "status": "checked",
+   "total_num": 699.0,
+   "price": {
+    "unsure": true,
+    "note": "Read from the page's embedded data, not the rendered page. This may be the regular price; a sale price was not confirmed",
+    "value": "S$699",
+    "source": "https://www.harveynorman.com.sg/home-appliances/small-kitchen-appliances-en/fryers/ninja-combi-14-in-1multicooker-sfp701.html",
+    "method": "text",
+    "quote": "'offerPrice': \"699\"",
+    "short": "S$699 (unconfirmed)"
+   },
+   "deal": {
+    "missing": true
+   },
+   "total_cost": {
+    "unsure": true,
+    "note": "Price unconfirmed, delivery not read"
+   },
+   "seller_rating": {
+    "missing": true
+   },
+   "seller_good": {
+    "missing": true
+   },
+   "seller_bad": {
+    "missing": true
+   },
+   "warranty": {
+    "missing": true
+   },
+   "import_type": {
+    "missing": true
+   },
+   "after_sales": {
+    "missing": true
+   },
+   "delivery": {
+    "missing": true
+   },
+   "stock": {
+    "unsure": true,
+    "note": "From embedded page data only",
+    "value": "InStock",
+    "source": "https://www.harveynorman.com.sg/home-appliances/small-kitchen-appliances-en/fryers/ninja-combi-14-in-1multicooker-sfp701.html",
+    "method": "text",
+    "quote": "'offerAvailability': \"http://schema.org/InStock\"",
+    "short": "In stock?"
+   }
+  },
+  {
+   "platform": "Shopee",
+   "status": "blocked",
+   "reason": "Script found no structured data and the browser showed a login wall ('Looks like you're not logged in yet'). Search listed several seller listings but their prices were not read"
+  }
+ ],
+ "skipped": [
+  {
+   "platform": "Taobao",
+   "reason": "new only; no SG warranty; electrical safety risk (category map)"
+  },
+  {
+   "platform": "Carousell",
+   "reason": "user wants new only"
+  }
+ ]
+}
